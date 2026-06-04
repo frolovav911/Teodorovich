@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пивной рай.</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar bg-light shadow-sm">
+        <div class="container-fluid">
+            <button class="navbar-toggler me-4" type="button" 
+                    data-bs-toggle="collapse" 
+                    data-bs-target="#sidebarMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <a class="navbar-brand me-auto" href="#">
+                <h4 class="me-0">Пивной рай</h4>
+            </a>
+        </div>
+    </nav>
+    <div class="container-fluid p-0">
+        <div class="row g-0">
+            <!-- Меню слева - ВДОЛЬ ВСЕЙ СТРАНИЦЫ -->
+            <div class="bg-light collapse collapse-horizontal col-auto min-vh-100" id="sidebarMenu">
+                <div class="p-0" style="width: 250px;">  <!-- p-0 убирает отступы -->
+                    <div class="list-group list-group-flush">
+                        <a href="#" class="list-group-item list-group-item-action bg-light py-3">Главная</a>
+                        <a href="pages/menu.html" class="list-group-item list-group-item-action bg-light py-3">Каталог</a>
+                        <a href="#" class="list-group-item list-group-item-action bg-light py-3">Контакты</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Контент справа - ВСЯ ОСТАЛЬНАЯ ШИРИНА -->
+            <div class="col p-0">
+                <!-- Герой секция -->
+                <div class="position-relative" style="height: 100vh;">
+                    <div class="position-absolute top-0 start-0 w-100 h-100">
+                        <img src="src/главная1.png" class="w-100 h-100 object-fit-cover" alt="Фон">
+                    </div>
+                    <div class="position-relative d-flex align-items-center justify-content-center h-100">
+                        <div class="text-center">
+                            <h1 class="display-4 fw-bold">Добро пожаловать в Пивной рай</h1>
+                            <p class="fs-4 fw-bold">Купите закуски к пиву на вечер</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Весь остальной контент -->
+                <!-- После герой-секции с картинкой и до карточек с пиццей -->
+                <div class="container my-5">
+                    <!-- Заголовок секции -->
+                    <div class="text-center mb-5">
+                        <h2 class="display-6 fw-bold">Открыто с крещения Руси</h2>
+                        <p class="lead text-muted">Готовим с душой и любовью к натуральным продуктам</p>
+                    </div>
+                    
+                    <!-- Преимущества в три колонки -->
+                    <div class="row g-4 mb-5">
+                        <div class="col-md-4">
+                            <div class="card h-100 border-0 bg-light text-center p-4">
+                                <div class="display-1 mb-3"></div>
+                                <img src="src/море1.png" img>
+                                <h4>Самые свежие ингридиенты</h4>
+                                <p class="text-muted">Ловим сами! Они не сопротивляются</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card h-100 border-0 bg-light text-center p-4">
+                                <div class="display-1 mb-3"></div>
+                                <img src="src/мишлен.png" img>
+                                <h4>Звезды Michelin</h4>
+                                <p class="text-muted">Самое лучшее качество у нас!</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card h-100 border-0 bg-light text-center p-4">
+                                <div class="display-1 mb-3"></div>
+                                <img src="src/коробка.png" img>
+                                <h4>Быстрая доставка</h4>
+                                <p class="text-muted">При заказе от 1000 ₽ — привезём за 30 минут</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- История создания -->
+                    <div class="row align-items-center mb-5">
+                        <div class="col-md-6">
+                            <img src="src/главблюдо1.png" class="img-fluid rounded-4 shadow" alt="Наш ресторан">
+                        </div>
+                        <div class="col-md-6">
+                            <h3 class="mb-4">Как всё начиналось</h3>
+                            <p class="fs-5">В 1900 году мы собрали троих алкоголиков и открыли паб. Секрет был прост: <span class="fw-bold text-primary">все хотят закуски к пиву</span>.</p>
+                            <p class="fs-5">Сегодня у нас 100 заведений, никто не остался равнодушным.</p>
+                            <div class="mt-4">
+                                <span class="badge bg-success fs-6 p-3 me-2">1026 лет опыта</span>
+                                <span class="badge bg-warning text-dark fs-6 p-3">500 000+ довольных клиентов</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

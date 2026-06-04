@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пивной рай</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar bg-light shadow-sm">
+        <div class="container-fluid">
+            <button class="navbar-toggler me-4" type="button" 
+                    data-bs-toggle="collapse" 
+                    data-bs-target="#sidebarMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <a class="navbar-brand me-auto" href="#">
+                <h4 class="me-0">Пивной рай</h4>
+            </a>
+        </div>
+    </nav>
+
+    <div class="container-fluid p-0">
+        <div class="row g-0">
+            <!-- Меню слева - ВДОЛЬ ВСЕЙ СТРАНИЦЫ -->
+            <div class="bg-light collapse collapse-horizontal col-auto min-vh-100" id="sidebarMenu">
+                <div class="p-0" style="width: 250px;">  <!-- p-0 убирает отступы -->
+                    <div class="list-group list-group-flush">
+                        <a href="../index.html" class="list-group-item list-group-item-action bg-light py-3">Главная</a>
+                        <a href="pages/menu.html" class="list-group-item list-group-item-action bg-light py-3">Каталог</a>
+                        <a href="#" class="list-group-item list-group-item-action bg-light py-3">Контакты</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Контент справа - ВСЯ ОСТАЛЬНАЯ ШИРИНА -->
+            <div class="col p-0">
+                <!--Весь остальной контент-->
+                <div class="container my-5">
+                    <div class="card mb-5 shadow-sm">
+                        <div class="card-header bg-white">
+                            <ul class="nav nav-tabs card-header-tabs fs-5" id="categoryTab" role="tablist">
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link active px-4 py-3" data-bs-toggle="tab" data-bs-target="#food-card" type="button" role="tab">
+                                        Еда
+                                    </button>
+                                </li>
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link px-4 py-3" data-bs-toggle="tab" data-bs-target="#food1-card" type="button" role="tab">
+                                        Закуски
+                                    </button>
+                                </li>
+                            </ul>
+                        </div>
+                    <div class="card-body tab-content">
+                        <!--Pizza-->
+                        <div class="tab-pane fada show active" id="food-card" role="tabpanel">
+                            <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
+                                <div class="col">
+                                    <div class="card" style="width: 18rem;">
+                                        <img src="../src/греческий.png" class="card-img-top" alt="...">
+                                        <div class="card-body">
+                                            <h5 class="card-title">Греческий салат</h5>
+                                            <p class="card-text">Помидоры, огурцы, лук, перец, фегета, маслины.</p>
+                                            <a href="card-12.html" class="btn btn-primary">Купить</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col">
+                                    <div class="card" style="width: 18rem;">
+                                        <img src="../src/цезарь.png" class="card-img-top" alt="...">
+                                        <div class="card-body">
+                                            <h5 class="card-title">Цезарь</h5>
+                                            <p class="card-text">Курица, листья салата, сухарики, пармезан, помидоры черри, соус.</p>
+                                            <a href="card-13.html" class="btn btn-primary">Купить</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col">
+                                    <div class="card" style="width: 18rem;">
+                                        <img src="../src/тако.png" class="card-img-top" alt="...">
+                                        <div class="card-body">
+                                            <h5 class="card-title">Бурито</h5>
+                                            <p class="card-text">Тортилья, соус на основе авокадо, сыр моцарелла, кукуруза, морковь, помидоры.</p>
+                                            <a href="card-03.html" class="btn btn-primary">Купить</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col">
+                                    <div class="card" style="width: 18rem;">
+                                        <img src="../src/тако с курецой.png" class="card-img-top" alt="...">
+                                        <div class="card-body">
+                                            <h5 class="card-title">Бурито с курицей</h5>
+                                            <p class="card-text">Курица, тортилья, соус на основе авокадо, сыр моцарелла, кукуруза, морковь, помидоры.</p>
+                                            <a href="card-07.html" class="btn btn-primary">Купить</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col">
+                                    <div class="card" style="width: 18rem;">
+                                        <img src="../src/тако с мясом.png" class="card-img-top" alt="...">
+                                        <div class="card-body">
+                                            <h5 class="card-title">Бурито с мясом</h5>
+                                            <p class="card-text">Говядина, тортилья, соус на основе авокадо, сыр моцарелла, кукуруза, морковь, помидоры.</p>
+                                            <a href="card-11.html" class="btn btn-primary">Купить</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col">
+                                    <div class="card" style="width: 18rem;">
+                                        <img src="../src/нечто с гребами.png" class="card-img-top" alt="...">
+                                        <div class="card-body">
+                                            <h5 class="card-title">Спагетти с грибами</h5>
+                                            <p class="card-text">Макароны, соус, грибы, петрушка, укроп, соль.</p>
+                                            <a href="card-04.html" class="btn btn-primary">Купить</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col">
+                                    <div class="card" style="width: 18rem;">
+                                        <img src="../src/нечто.png" class="card-img-top" alt="...">
+                                        <div class="card-body">
+                                            <h5 class="card-title">Спагетти с фрикадельками</h5>
+                                            <p class="card-text">Макароны, соус, фрикадельки, петрушка, укроп, соль.</p>
+                                            <a href="card-10.html" class="btn btn-primary">Купить</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col">
+                                    <div class="card" style="width: 18rem;">
+                                        <img src="../src/пицца.png" class="card-img-top" alt="...">
+                                        <div class="card-body">
+                                            <h5 class="card-title">Пицца</h5>
+                                            <p class="card-text">Тесто, томатный соус, сыр, пепперони.</p>
+                                            <a href="card-01.html" class="btn btn-primary">Купить</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>              
+                        <div class="tab-pane fade" id="food1-card" role="tabpanel">
+                            <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
+                                    <div class="col">
+                                        <div class="card" style="width: 18rem;">
+                                            <img src="../src/кириешкистейк.png" class="card-img-top" alt="...">
+                                            <div class="card-body">
+                                                <h5 class="card-title">Кириешки</h5>
+                                                <p class="card-text">Со вкусом стейка.</p>
+                                                <a href="card-200.html" class="btn btn-primary">Купить</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col">
+                                        <div class="card" style="width: 18rem;">
+                                            <img src="../src/кириешкиикра1.png" class="card-img-top" alt="...">
+                                            <div class="card-body">
+                                                <h5 class="card-title">Кириешки</h5>
+                                                <p class="card-text">Со вкусом икры.</p>
+                                                <a href="card-05.html" class="btn btn-primary">Купить</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col">
+                                        <div class="card" style="width: 18rem;">
+                                            <img src="../src/кириешкиплесень1.png" class="card-img-top" alt="...">
+                                            <div class="card-body">
+                                                <h5 class="card-title">Кириешки</h5>
+                                                <p class="card-text">о вкусом плесени.</p>
+                                                <a href="card-06.html" class="btn btn-primary">Купить</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col">
+                                        <div class="card" style="width: 18rem;">
+                                            <img src="../src/лук.png" class="card-img-top" alt="...">
+                                            <div class="card-body">
+                                                <h5 class="card-title">Луковые кольца</h5>
+                                                <p class="card-text">Лук, панировка, соль.</p>
+                                                <a href="card-08.html" class="btn btn-primary">Купить</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col">
+                                        <div class="card" style="width: 18rem;">
+                                            <img src="../src/рыба.png" class="card-img-top" alt="...">
+                                            <div class="card-body">
+                                                <h5 class="card-title">Сушёная рыба</h5>
+                                                <p class="card-text">Окунь.</p>
+                                                <a href="card-100.html" class="btn btn-primary">Купить</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

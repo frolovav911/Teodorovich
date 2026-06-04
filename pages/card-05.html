@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Маргарита | Вкусные буквы</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body>
+    <nav class="navbar bg-light shadow-sm">
+        <div class="container-fluid">
+            <button class="navbar-toggler me-4" type="button" 
+                    data-bs-toggle="collapse" 
+                    data-bs-target="#sidebarMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <a class="navbar-brand me-auto" href="../index.html">
+                <h4 class="me-0">Вкусные буквы</h4>
+            </a>
+        </div>
+    </nav>
+
+    <div class="container-fluid p-0">
+        <div class="row g-0">
+            <!-- Меню слева -->
+            <div class="bg-light collapse collapse-horizontal col-auto" id="sidebarMenu">
+                <div class="p-0" style="width: 250px;">
+                    <div class="list-group list-group-flush">
+                        <a href="../index.html" class="list-group-item list-group-item-action bg-light py-3">Главная</a>
+                        <a href="catalog.html" class="list-group-item list-group-item-action bg-light py-3">Каталог</a>
+                        <a href="#" class="list-group-item list-group-item-action bg-light py-3">Контакты</a>
+                        <a href="#" class="list-group-item list-group-item-action bg-light py-3">О нас</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Контент -->
+            <div class="col p-0">
+                <div class="container my-4">
+                    <!-- Кнопка назад -->
+                    <a href="javascript:history.back()" class="btn btn-outline-secondary mb-4">
+                        ← Назад к меню
+                    </a>
+
+                    <!-- Карточка блюда -->
+                    <div class="row">
+                        <div class="col-lg-6 mb-4">
+                            <img src="../src/кириешкиикра1.png" class="card-img-top" alt="...">
+                        </div>
+                        
+                        <div class="col-lg-6">
+                            <h1 class="display-5 fw-bold mb-3">Сухарики с икрой</h1>
+                            
+                            <p class="lead text-muted mb-4">
+                                Сухарики с приятным привкусом моря подарят вам множество приятных эмоций.
+                            </p>
+                            
+                            <hr>
+                            
+                            <!-- Состав -->
+                            <div class="mb-4">
+                                <h5><i class="bi bi-basket"></i> Состав:</h5>
+                                <ul class="list-unstyled">
+                                    <li>✓ Хлеб ржаной</li>
+                                    <li>✓ Приправа со вкусом икры </li>
+                                    <li>✓ Соль морская (12 г)</li>
+                                </ul>
+                            </div>
+                            
+                            <!-- Вес -->
+                            <div class="mb-4">
+                                <span class="badge bg-light text-dark"><i class="bi bi-weight"></i> 50 г</span>
+                            </div>
+                            
+                            <hr>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
